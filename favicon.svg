@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+
+  <!-- Orange person - top left -->
+  <circle cx="23" cy="22" r="7" fill="#F97316"/>
+  <path d="M23 29 Q18 42 14 55 Q30 48 44 50 Q36 38 23 29Z" fill="#F97316"/>
+
+  <!-- Blue person - top right -->
+  <circle cx="77" cy="22" r="7" fill="#3BB8F0"/>
+  <path d="M77 29 Q82 42 86 55 Q70 48 56 50 Q64 38 77 29Z" fill="#3BB8F0"/>
+
+  <!-- Green person - bottom left -->
+  <circle cx="23" cy="78" r="7" fill="#7AC925"/>
+  <path d="M23 71 Q18 58 14 45 Q30 52 44 50 Q36 62 23 71Z" fill="#7AC925"/>
+
+  <!-- Dark person - bottom right -->
+  <circle cx="77" cy="78" r="7" fill="#2D2D2D"/>
+  <path d="M77 71 Q82 58 86 45 Q70 52 56 50 Q64 62 77 71Z" fill="#2D2D2D"/>
+
+  <!-- HR bold green text in center -->
+  <text
+    x="50" y="56"
+    text-anchor="middle"
+    font-family="'Arial Black', 'Arial Bold', Impact, sans-serif"
+    font-size="26"
+    font-weight="900"
+    fill="#7AC925"
+    letter-spacing="-1"
+  >HR</text>
+
+</svg>
